@@ -1,0 +1,4 @@
+dependencies {
+    implementation 'com.github.BrainbitLLC:neurosdk2:1.0.6.34'
+}
+            
